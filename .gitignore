@@ -1,0 +1,6 @@
+/gosapp
+/gosapp.exe
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
